@@ -29,7 +29,7 @@ dependencies:
   # Local Database / Cache
   hive: ^2.2.3
   hive_flutter: ^1.1.0
-  path_provider: ^2.1.2
+  path_provider: ^2.1.7
 
   # UI / Image Caching
   cached_network_image: ^4.0.5
